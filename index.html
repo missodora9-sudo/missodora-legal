@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -175,15 +175,22 @@
 
         <h2>5. Partage des données et prestataires</h2>
         <p>MissOdora ne vend pas vos données personnelles.</p>
-        <p>Vos données peuvent être communiquées, dans la limite de ce qui est nécessaire, aux prestataires intervenant dans le fonctionnement de nos services :</p>
+        <p>Vos données peuvent être communiquées, dans la limite de ce qui est nécessaire, aux prestataires intervenant dans le fonctionnement et la gestion de nos services :</p>
         <ul>
-            <li><strong>Firebase / Google :</strong> services d'authentification et de base de données nécessaires au fonctionnement de l'application ;</li>
-            <li><strong>Stripe :</strong> traitement et sécurisation des paiements ;</li>
-            <li><strong>Brevo :</strong> acheminement des emails nécessaires au fonctionnement du service, notamment les communications de vérification et les messages liés au compte ;</li>
-            <li><strong>Transporteurs :</strong> informations nécessaires à l'expédition et à la livraison des commandes, notamment le nom et l'adresse du destinataire.</li>
+            <li><strong>Firebase / Google :</strong> utilisation de Firebase Authentication pour la création, la gestion et l'authentification des comptes clients, ainsi que de Cloud Firestore pour le stockage et la gestion des données nécessaires au fonctionnement de l'application, notamment les informations relatives aux clients et aux commandes.</li>
+
+            <li><strong>Stripe :</strong> traitement et sécurisation des paiements par carte bancaire, vérification du statut des transactions et gestion des opérations de paiement.</li>
+
+            <li><strong>Brevo :</strong> acheminement des emails nécessaires au fonctionnement du service, notamment l'envoi des codes de vérification d'adresse email à 6 chiffres, ainsi que les communications transactionnelles liées aux comptes clients et aux commandes. Ces emails ne constituent pas des communications publicitaires.</li>
+
+            <li><strong>Render :</strong> hébergement et exécution du serveur backend de MissOdora. Ce prestataire assure l'infrastructure technique permettant le fonctionnement des services, le traitement des requêtes de l'application et les échanges avec les différents services utilisés par MissOdora. Des données techniques nécessaires au fonctionnement et à la sécurité du serveur peuvent être traitées.</li>
+
+            <li><strong>Google Drive :</strong> archivage automatique des factures de MissOdora depuis le serveur backend vers un espace de stockage dédié intitulé « MISSODORA – FACTURES ». Ces documents peuvent contenir des informations relatives aux clients et à leurs achats, notamment leur identité, leurs coordonnées, les produits commandés et les montants facturés. Cet archivage répond notamment aux obligations comptables et fiscales de MissOdora.</li>
+
+            <li><strong>Transporteurs :</strong> transmission des informations strictement nécessaires à l'expédition et à la livraison des commandes, notamment le nom, l'adresse de livraison et, lorsque cela est nécessaire, les coordonnées du destinataire.</li>
         </ul>
         <p>Ces prestataires traitent les données dans le cadre des services qu'ils fournissent et selon leurs propres engagements contractuels et politiques de confidentialité.</p>
-        <p>Certains prestataires peuvent traiter des données depuis des pays situés en dehors de l'Union européenne ou de l'Espace économique européen. Lorsque cela se produit, les transferts doivent être encadrés par les garanties prévues par la réglementation applicable, notamment une décision d'adéquation ou des clauses contractuelles types lorsque cela est nécessaire.</p>
+        <p>Certains prestataires peuvent traiter des données depuis des pays situés en dehors de l'Union européenne ou de l'Espace économique européen. Lorsque cela se produit, les transferts sont encadrés par les garanties prévues par la réglementation applicable, notamment une décision d'adéquation ou des clauses contractuelles types lorsque cela est nécessaire.</p>
 
         <h2>6. Durée de conservation</h2>
         <p>Les données personnelles sont conservées pendant une durée limitée, proportionnée à la finalité du traitement et conformément aux obligations légales applicables.</p>
@@ -265,3 +272,4 @@
     </div>
 </body>
 </html>
+```
